@@ -15,9 +15,9 @@
     <PackageVersion Include="Microsoft.Extensions.ServiceDiscovery" Version="11.0.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
     <PackageVersion Include="NJsonSchema" Version="11.6.2" />
-    <PackageVersion Include="PatternKit.Core" Version="0.147.37" />
-    <PackageVersion Include="TinyBDD" Version="0.19.48" />
-    <PackageVersion Include="TinyBDD.Xunit" Version="0.19.48" />
+    <PackageVersion Include="PatternKit.Core" Version="0.147.39" />
+    <PackageVersion Include="TinyBDD" Version="0.19.49" />
+    <PackageVersion Include="TinyBDD.Xunit" Version="0.19.49" />
     <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0" />
     <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0" />
     <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.21.0" />
